@@ -1,6 +1,6 @@
-# Respostas sobre o Ciclo de Vida e Banco de Dados Android
+# Respostas sobre o CRUD de Alunos após adicionar as funcionalidades de Atualizar / Excluir 
 
-## 1) Ciclo de Vida e Atualização: onResume() vs onCreate()
+## 1) Ciclo de Vida e Atualização: onResume() e onCreate()
 
 ### Pergunta:
 No projeto de listagem de alunos, por que utilizamos o método `onResume()` para carregar a lista do banco de dados em vez de deixarmos apenas no `onCreate()`? O que aconteceria com a interface se o usuário editasse um aluno e voltasse para a lista caso o carregamento estivesse apenas no `onCreate()`?
@@ -28,7 +28,7 @@ A interface ficaria **desatualizada**. O usuário editaria um dado, veria a mens
 
 ---
 
-## 2) Identificação de Registros: Posição vs ID
+## 2) Identificação de Registros: Diferença entre Posição e ID
 
 ### Pergunta:
 Ao utilizar um `ContextMenu` para excluir um aluno, o código utiliza `menuInfo.position` para obter o aluno da lista. Explique a diferença entre essa "posição" e o "ID" do aluno. Por que não podemos usar a posição diretamente como se fosse a Chave Primária no comando `banco.delete`?
@@ -83,7 +83,7 @@ Esses três comandos são necessários para manter a **consistência** entre o q
 
 ---
 
-## 4) Transferência de Dados (Intents): O Papel do Serializable
+## 4) Transferência de Dados (Intents): Serializable
 
 ### Pergunta:
 Para atualizar um aluno, usamos o `it.putExtra("aluno", alunoAtualizar)`. Para que isso funcione, a classe Aluno precisa implementar qual interface? Explique brevemente para que serve essa interface no Android.
@@ -104,7 +104,7 @@ Sem implementar o `Serializable`, o Android não saberia como "decompor" o seu o
 
 ---
 
-## 5) Interface e Adapter: O Papel do comando de atualização
+## 5) Interface e Adapter: Comando de atualização de interface visual.
 
 ### Pergunta:
 Após excluir um aluno no banco de dados e remover das listas, usamos o comando `listView.invalidateViews()` (ou `notifyDataSetChanged()`). Qual é a função específica deste comando para o usuário final? Se o comando fosse esquecido, o que o usuário veria na tela logo após clicar em "SIM" na exclusão?
