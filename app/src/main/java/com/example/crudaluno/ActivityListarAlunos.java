@@ -89,6 +89,7 @@ public class ActivityListarAlunos extends AppCompatActivity {
         startActivity(intent);
     }
 
+    //Confirmação de excluisão
     private void confirmarExclusao(Aluno alunoExcluir) {
         AlertDialog dialog = new AlertDialog.Builder(this)
                 .setTitle("Atenção")
@@ -106,7 +107,6 @@ public class ActivityListarAlunos extends AppCompatActivity {
                 .create();
         dialog.show();
     }
-
     private void recarregarLista() {
         alunos.clear();
         alunos.addAll(dao.obterTodos());
