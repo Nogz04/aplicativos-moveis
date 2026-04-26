@@ -91,8 +91,12 @@ public class Aluno implements Serializable {
     }
 
     @Override
-    public String toString(){
-        return nome;
+    public String toString() {
+        return "Nome: " + nome +
+                "\nCPF: " + cpf +
+                "\nTel: " + telefone +
+                "\nCurso: " + curso +
+                "\nEndereço: " + endereco;
     }
 
 }

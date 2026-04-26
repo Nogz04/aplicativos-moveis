@@ -30,4 +30,9 @@ public interface AlunoDaoRoom {
     @Query("SELECT COUNT(*) FROM aluno WHERE cpf = :cpf")
     int cpfExistente(String cpf);
 
+    // O operador LIKE com :nome + '%' busca nomes que começam com o que foi digitado
+    @Query("SELECT * FROM aluno WHERE nome LIKE '%' || :nome || '%'")
+    List<Aluno> filtrarPorNome(String nome);
+
+
 }

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText android:id="@+id/etCep" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="CEP" android:inputType="number" />
+
+    <Button android:id="@+id/btnConsultarCep" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Consultar ViaCEP" android:onClick="buscarCep"/>
+
+    <EditText android:id="@+id/etLogradouro" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Logradouro" />
+    <EditText android:id="@+id/etBairro" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Bairro" />
+    <EditText android:id="@+id/etCidade" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Cidade" />
+    <EditText android:id="@+id/etUf" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Estado (UF)" />
+    <EditText android:id="@+id/etNumero" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Número" android:inputType="number" />
+    <EditText android:id="@+id/etComplemento" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Complemento" />
+
+    <Button android:id="@+id/btnSalvarEndereco" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Salvar Endereço" android:onClick="retornarEndereco" />
+
+    <Button
+        android:id="@+id/btnVoltarEndereco"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Voltar sem salvar"
+        android:backgroundTint="#808080"
+        android:onClick="voltar" />
+
+</LinearLayout>
